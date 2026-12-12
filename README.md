@@ -80,3 +80,11 @@ func getTopTenUsers() {
 }
 ```
 Notice that `topUsers` is of type `[TopUser_DTO]`. This is to distinguish this struct as result from the API so that you can be flexible with your naming.
+
+## Status
+
+Kept in the December 2026 repo cleanup, alongside [swift-retrojoy](https://github.com/claytonsulby/swift-retrojoy), the RetroAchievements app.
+
+## Claude rules
+
+`.claude/settings.json` turns on the `workspace-standards` and `anything-apps` plugins from [claude-plugins](https://github.com/claytonsulby/claude-plugins), so Claude Code follows the same workspace rules here as in the other repos.
